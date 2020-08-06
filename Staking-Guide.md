@@ -8,18 +8,18 @@ Make sure your antivirus and firewall are disabled and other administrator privi
 Then you must download the bootstrap using OPERA or CHROME internet browser and synchronize your wallet using the guides on the “wallets” page (this can take up to 4 hours with the current bootstrap, or 7 days without it).
 Before you continue, ENCRYPT your wallet by going to Settings->ENCRYPT WALLET and entering a PASSPHRASE. WRITE DOWN THIS PASSPHRASE, IF YOU FORGET OR LOSE IT, YOUR COINS WILL NOT BE RECOVERABLE!
 Once you have downloaded and synced your wallet, transfer your Peepcoin from the exchange to your Peepcoin wallet.
-Then unlock your wallet by going to Settings->UNLOCK WALLET then enter your PASSPHRASE and wait 510 minutes for it to begin staking. Once your Peepcoins begin staking, it will have a low weight, this “weight” will increase over time, and eventually, you will get a stake reward, averaging approximately .272% a day averaged.
+Then unlock your wallet by going to Settings->UNLOCK WALLET then enter your PASSPHRASE and wait 510 minutes for it to begin staking. Once your Peepcoins begin staking, it will have a low weight, this “weight” will increase over time, and eventually, you will get a stake reward, averaging approximately 0.00013% a day averaged.
  
 
 ## What is the return on Peepcoin staking?
 
-Peepcoin has 100% annual staking, this averages to approximately .272% per day if you are getting daily Peepcoin rewards.
+Peepcoin has 5% annual staking, this averages to approximately 0.00013% per day if you are getting daily Peepcoin rewards.
 
  
 
 ## How many coins do I need to stake daily?
 
-At current Peepcoin network difficulty (displayed here 24/7 on the block explorer or via “getinfo” command on the wallet’s debug console) you will require ~50 million Peepcoin to stake daily. This is a very rough estimate, as the difficulty can vary widely. The annual return on Peepcoin is always 100%, no matter when you *get* your reward.
+At current Peepcoin network difficulty (displayed here 24/7 on the block explorer or via “getinfo” command on the wallet’s debug console) you will require ~50 million Peepcoin to stake daily. This is a very rough estimate, as the difficulty can vary widely. The annual return on Peepcoin is always 5%, no matter when you *get* your reward.
 
  
 
@@ -117,7 +117,7 @@ Peepcoin.conf Staking Options Explained​
 1. Staking starts when Peepcoins reach 510 confirms.
 
 2. Wallet uses every input for staking. Every coin in a wallet above 510 confirms gains “staking weight”.
-# It’s also based on slight luck and difficulty, but Peepcoin’s average is 100% annually
+# It’s also based on slight luck and difficulty, but Peepcoin’s average is 5% annually
 
 3. After a coin stack stakes, its coinage is reset to 0, so this group of staked coins must wait 510 confirms to begin gaining staking weight again
 
